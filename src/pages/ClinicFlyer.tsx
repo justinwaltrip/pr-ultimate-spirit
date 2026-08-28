@@ -3,9 +3,11 @@ import {
 	CheckCircle2,
 	Clock,
 	Disc3,
-	MapPin,
+	Globe,
 	Mail,
+	MapPin,
 } from "lucide-react";
+import { WEBSITE_URL } from "@/lib/website";
 
 const highlights = [
 	"No registration required; just show up",
@@ -45,8 +47,8 @@ const ClinicFlyer = () => {
 								<span className="block text-5xl md:text-6xl">Clinic</span>
 							</h1>
 							<p className="mt-4 max-w-md text-lg text-muted-foreground">
-								Never played ultimate frisbee? One day is all it takes to fall in
-								love with the game.
+								Never played ultimate frisbee? One day is all it takes to fall
+								in love with the game.
 							</p>
 						</div>
 
@@ -72,7 +74,7 @@ const ClinicFlyer = () => {
 								Thursday, Sept 3, 2026
 							</p>
 							<p className="mt-1 flex items-center gap-1.5 text-sm text-muted-foreground">
-								<Clock className="h-4 w-4 shrink-0" /> 4:00 – 6:00 PM
+								<Clock className="h-4 w-4 shrink-0" /> 4:00 - 6:00 PM
 							</p>
 						</div>
 						<div className="bg-card p-5">
@@ -112,9 +114,7 @@ const ClinicFlyer = () => {
 								{highlights.map((item) => (
 									<li key={item} className="flex items-start gap-2.5">
 										<CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-										<span className="text-base leading-snug">
-											{item}
-										</span>
+										<span className="text-base leading-snug">{item}</span>
 									</li>
 								))}
 							</ul>
@@ -128,8 +128,8 @@ const ClinicFlyer = () => {
 								<span className="font-semibold text-foreground">
 									September 2
 								</span>{" "}
-								and practices Monday, Wednesday & Thursday 4–6 PM at
-								Pine-Richland High School. No tryouts, no pressure. {" "}
+								and practices Monday, Wednesday & Thursday 4:00-6:00 PM at
+								Pine-Richland High School. No tryouts, no pressure.{" "}
 								<span className="font-semibold text-foreground">
 									all skill levels welcome
 								</span>
@@ -143,13 +143,24 @@ const ClinicFlyer = () => {
 						</div>
 					</div>
 
-					<div className="gradient-primary flex items-center justify-between p-4">
+					<div className="gradient-primary flex flex-wrap items-center justify-between gap-2 p-4">
 						<p className="flex items-center gap-2 font-display text-lg font-bold uppercase tracking-wide text-primary-foreground">
 							<Disc3 className="h-5 w-5" />
-							Pine-Richland Ultimate, Open Division I
+							<a
+								href={WEBSITE_URL}
+								className="transition-opacity hover:opacity-80"
+							>
+								Pine-Richland Ultimate, Open Division I
+							</a>
 						</p>
-						<p className="font-display text-lg font-bold uppercase tracking-wide text-primary-foreground/80">
-							@prultimate
+						<p className="flex items-center gap-3 font-display text-lg font-bold uppercase tracking-wide text-primary-foreground/80">
+							<a
+								href={WEBSITE_URL}
+								className="flex items-center gap-1.5 transition-opacity hover:opacity-80"
+							>
+								<Globe className="h-5 w-5" />
+								prultimate.com
+							</a>
 						</p>
 					</div>
 				</div>
