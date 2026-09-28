@@ -32,7 +32,6 @@ const Header = () => {
 	}, [isMenuOpen]);
 
 	const navLinks = [
-		{ href: "#fundraiser", label: "Fundraiser" },
 		{ href: "#schedule", label: "Schedule" },
 		{ href: "#about", label: "About" },
 		{ href: "#history", label: "History" },

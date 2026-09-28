@@ -18,7 +18,7 @@ const seasons = [
 			{
 				label: "Note",
 				value:
-					"Tuesdays reserved for potential games. Softball uses the outfield Tuesdays and Thursdays through October 1.",
+					"Tuesdays reserved for potential games (sometimes at Eden Hall Upper Elementary). Softball uses the outfield Tuesdays and Thursdays through October 1.",
 			},
 		],
 	},
@@ -139,6 +139,11 @@ const Schedule = () => {
 						Pine-Richland High School
 						<br />
 						700 Warrendale Rd, Gibsonia, PA 15044
+						<br />
+						<br />
+						Eden Hall Upper Elementary
+						<br />
+						3900 Bakerstown Rd, Gibsonia, PA 15044
 					</p>
 				</div>
 

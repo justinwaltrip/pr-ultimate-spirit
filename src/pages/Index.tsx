@@ -4,7 +4,6 @@ import Calendar from "@/components/Calendar";
 import Contact from "@/components/Contact";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
-import Fundraiser from "@/components/Fundraiser";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import History from "@/components/History";
@@ -33,7 +32,6 @@ const Index = () => {
 			*/}
 			<main id="main" className="min-h-screen">
 				<Hero />
-				<Fundraiser />
 				<Schedule />
 				<About />
 				<History />
