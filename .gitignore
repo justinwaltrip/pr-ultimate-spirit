@@ -41,3 +41,6 @@ devenv.local.yaml
 
 # direnv
 .direnv
+
+# Jersey design work (separate nested git repo)
+jerseys/
