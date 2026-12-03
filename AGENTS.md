@@ -149,10 +149,3 @@ npx eslint src/components/<MyComponent>.tsx src/pages/<MyPage>.tsx
 - Static build (`dist/`) is deployable to GitHub Pages, Vercel, Netlify, Cloudflare Pages, etc.
 - `npm run deploy` runs `predeploy` (the build) then publishes to the `gh-pages` branch.
 
-## Tips for Agents
-
-- When adding a new section, create a new file in `src/components/`, add an entry to `src/pages/Index.tsx`, and keep the tab indentation.
-- Do not touch `src/components/ui/` or `node_modules`.
-- Prefer editing existing components over creating new ones.
-- Verify with `npm run build` at minimum. Lint only the files you touched.
-- No test runner is configured; manual verification (dev server or build) is the accepted workflow.
