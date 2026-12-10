@@ -27,6 +27,8 @@ Guidance for AI agents and contributors working in this repository.
 
 There is no test suite or typecheck script in `package.json`. TypeScript is checked implicitly by `tsc` via the `vite` build; ESLint runs the TS parser.
 
+Non-npm helpers live in `scripts/` and are run with `node` (`screenshot.mjs`).
+
 ## Screenshot
 
 A reusable, dependency-light screenshot tool lives at `scripts/screenshot.mjs`
