@@ -151,3 +151,24 @@ npx eslint src/components/<MyComponent>.tsx src/pages/<MyPage>.tsx
 - Static build (`dist/`) is deployable to GitHub Pages, Vercel, Netlify, Cloudflare Pages, etc.
 - `npm run deploy` runs `predeploy` (the build) then publishes to the `gh-pages` branch.
 
+## Team operations
+
+Roster, family contacts, announcements and event logistics live in the private
+`pr-ultimate-ops` repo, not here. Keep this repo free of player and parent contact
+details, private messages, credentials and team account wiring.
+
+- Use the public contact email already shown on the site (`Contact.tsx`) for
+  contributor-facing questions.
+- Team announcements are drafted and sent through the channels documented in
+  `pr-ultimate-ops`; this repo only publishes the resulting public content.
+- If a task needs team context (a venue change, a carpool plan), ask for it rather than
+  reading private messages into this repo.
+
+## Tips for Agents
+
+- When adding a new section, create a new file in `src/components/`, add an entry to `src/pages/Index.tsx`, and keep the tab indentation.
+- Do not touch `src/components/ui/` or `node_modules`.
+- Prefer editing existing components over creating new ones.
+- Verify with `npm run build` at minimum. Lint only the files you touched.
+- No test runner is configured; manual verification (dev server or build) is the accepted workflow.
+- Need team context that only exists in iMessage (a venue change, a carpool plan)? Ask Justin; private message content does not belong in this repo.
